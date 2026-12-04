@@ -25,7 +25,7 @@
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="presentation.html">Présentation</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li class="formation"><a href="formation.html" aria-current="page">Formations</a></li>
+                    <li class="bouton"><a href="formation.html" aria-current="page">Formations</a></li>
                 </ul>
             </nav>
         </div>
@@ -44,8 +44,8 @@
         </section>
 
         <nav class="conteneur sous-navigation" aria-label="Sections de la page">
-            <a href="#formations">Formations</a>
-            <a href="#offres">Offres d'emploi et de stages</a>
+            <a href="#Formations">Formations</a>
+            <a href="#Offres">Offres d'emploi et de stages</a>
         </nav>
 
         <section class="conteneur" id="Intro">
@@ -55,50 +55,71 @@
             </p>
         </section>
 
-        <!-- Cartes provisoires : les destinations seront fournies par la cliente -->
-        <section class="formations-section conteneur" id="formations">
+        <section class="formations-section conteneur" id="Formations">
             <h2>Nos formations</h2>
-            <div class="formation-cards">
+            <div class="formation-cards flex row">
                 <div class="card formation-card">
-                    <h3>Bureautique</h3>
-                    <p class="information">Maîtrisez les outils de base de la bureautique pour optimiser votre productivité.</p>
-                    <p class="petite-info">À distance – Tout public</p>
-                    <button type="button" disabled>S'inscrire</button>
+                    <span>
+                        <h3>Bureautique</h3>
+                        <p class="information">Maîtrisez les outils de base de la bureautique pour optimiser votre productivité.</p>
+                        <p class="petite-info">À distance – Tout public</p>
+                    </span>
+
+                    <a href="" class="bouton">S'inscrire</a>
                 </div>
                 <div class="card formation-card">
-                    <h3>Insertion professionnelle</h3>
-                    <p class="information">Descriptif de la formation 2</p>
-                    <p class="petite-info">Public : demandeurs d'emploi</p>
-                    <button type="button" disabled>S'inscrire</button>
+                    <span>
+                        <h3>Insertion professionnelle</h3>
+                        <p class="information">Descriptif de la formation 2</p>
+                        <p class="petite-info">Public : demandeurs d'emploi</p>
+                    </span>
+
+                    <a href="" class="bouton">S'inscrire</a>
                 </div>
                 <div class="card formation-card">
-                    <h3>Développement durable</h3>
-                    <p class="information">Descriptif de la formation 3</p>
-                    <p class="petite-info">En présentiel – Tout public</p>
-                    <button type="button" disabled>S'inscrire</button>
+                    <span>
+                        <h3>Développement durable</h3>
+                        <p class="information">Descriptif de la formation 3</p>
+                        <p class="petite-info">En présentiel – Tout public</p>
+                    </span>
+
+                    <a href="" class="bouton">S'inscrire</a>
                 </div>
             </div>
         </section>
 
-        <!-- Offres (ex-page Offres) : TODO séparer offres internes et externes une fois validées -->
-        <section class="offres-section conteneur" id="offres">
+        
+        <section class="offres-section conteneur" id="Offres">
             <h2>Offres d'emploi et de stages</h2>
             <div class="offre-cards">
+
                 <article class="card offre-card">
-                    <h3>Agent d'accueil (H/F)</h3>
-                    <p>Accueil, orientation et accompagnement du public.</p>
-                    <button class="bouton-offre" type="button" disabled>Voir l'offre</button>
+                    <span>
+                        <h3>Agent d'accueil (H/F)</h3>
+                        <p>Accueil, orientation et accompagnement du public.</p>
+                    </span>
+
+                    <a href="" class="bouton">Voir l'offre</a>
                 </article>
+
                 <article class="card offre-card">
-                    <h3>Assistant administratif (H/F)</h3>
-                    <p>Appui à la gestion administrative et au suivi des dossiers.</p>
-                    <button class="bouton-offre" type="button" disabled>Voir l'offre</button>
+                    <span>
+                        <h3>Assistant administratif (H/F)</h3>
+                        <p>Appui à la gestion administrative et au suivi des dossiers.</p>
+                    </span>
+
+                    <a href="" class="bouton">Voir l'offre</a>
                 </article>
+
                 <article class="card offre-card">
-                    <h3>Chargé de projet (H/F)</h3>
-                    <p>Participer au développement des actions territoriales.</p>
-                    <button class="bouton-offre" type="button" disabled>Voir l'offre</button>
+                    <span>
+                        <h3>Chargé de projet (H/F)</h3>
+                        <p>Participer au développement des actions territoriales.</p>
+                    </span>
+
+                    <a href="" class="bouton">Voir l'offre</a>
                 </article>
+
             </div>
         </section>
     </main>
@@ -106,19 +127,17 @@
     <footer>
         <div class="conteneur">
 
-            <!-- Partie supérieure du footer -->
+
             <div class="footer-haut flex row">
 
-                <!-- Logo et liens -->
                 <div class="footer-gauche flex row">
 
-                    <!-- Logo -->
+
                     <a href="index.html" class="footer-logo">
                         <img src="./assets/logo/Logo_blanc_Ingeco_Territoires.png"
                             alt="Logo INGECO TERRITOIRES">
                     </a>
 
-                    <!-- Navigation -->
                     <nav class="navigation-footer"
                         aria-label="Navigation du pied de page">
                         <h2>Navigation</h2>
@@ -130,10 +149,10 @@
                         </ul>
                     </nav>
 
-                    <!-- Informations -->
+
                     <div class="informations-footer">
                         <h2>Informations</h2>
-                        <!-- Liens à définir ultérieurement -->
+
                         <ul>
                             <li>Mentions légales</li>
                             <li>Confidentialité</li>
@@ -142,7 +161,6 @@
                     </div>
                 </div>
 
-                <!-- Réseaux sociaux -->
                 <nav class="reseaux-sociaux"
                     aria-label="Réseaux sociaux">
                     <ul>
@@ -168,7 +186,6 @@
                 </nav>
             </div>
 
-            <!-- Partie inférieure du footer -->
             <div class="footer-bas">
                 <p>© 2026 INGECO Territoires — Tous droits réservés.</p>
             </div>

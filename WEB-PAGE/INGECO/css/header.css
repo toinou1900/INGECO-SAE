@@ -22,8 +22,8 @@ header > .conteneur > a img {
 }
 .navigation-principale li {
     display: flex;
-justify-content: center;
-align-items: center;
+    justify-content: center;
+    align-items: center;
 }
 .navigation-principale ul {
     display: flex;
@@ -41,15 +41,6 @@ align-items: center;
     transition: background-color 0.4s ease;
 }
 
-.navigation-principale li:not(.formation):hover {
+.navigation-principale li:not(.bouton):hover {
     background-color: var(--color-border);
-}
-
-.formation {
-    background-color: var(--color-primary);
-    color: var(--color-background);
-}
-
-.formation:hover {
-    background-color: var(--color-secondary);
 }
