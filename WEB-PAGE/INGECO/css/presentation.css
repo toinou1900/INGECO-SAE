@@ -1,19 +1,67 @@
 /* ============== NOTRE EQUIPE ============== */
 
 /* Bandeau de présentation, sous la photo */
-.equipe-intro {
-    background-color: var(--color-surface);
+.intro {
+
     text-align: center;
     padding-top: var(--spacing-xl);
     padding-bottom: var(--spacing-xl);
+    margin-bottom: var(--spacing-md);
 }
 
-.equipe-intro h2 {
+.intro h2 {
     color: var(--color-primary);
     margin-bottom: var(--spacing-sm);
 }
 
-/* Section des membres */
+/* --------------- */
+/* domaine Actions */
+.action-section{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.domaines-liste{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.domaine {
+    padding: var(--spacing-lg);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-accent);
+    border-radius: var(--radius);
+}
+
+.domaine h3 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Projet Principal */ 
+.domaine-principal {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: 0;
+    overflow: hidden;
+}
+
+.domaine-principal img {
+    width: 16rem;
+    align-self: stretch;
+    object-fit: cover;
+}
+
+.domaine-principal .contenu-domaine {
+    padding: var(--spacing-lg);
+}
+
+/* -------------- */
+/* Section Equipe */
 .equipe-section {
     padding-top: 3rem;
     padding-bottom: 3rem;
@@ -45,7 +93,7 @@
     display: flex;
     flex-direction: column;
     
-    background-color: var(--color-background);
+    background-color: var(--color-surface);
     border: 2px solid gray;
 }
 
@@ -74,19 +122,46 @@
     margin-bottom: var(--spacing-sm);
 }
 
-/* Autres rubriques conservées en attendant les informations */
-.proximite-section,
-.partenaires-section {
-    padding-top: var(--spacing-xl);
-    padding-bottom: var(--spacing-xl);
-}
+/* ------------------- */
+/* Section Partenaires */
 
-.proximite-section h2,
-.partenaires-section h2 {
-    color: var(--color-primary);
-    margin-bottom: var(--spacing-md);
-}
 
 .partenaires-section {
     margin-bottom: var(--spacing-xl);
+    padding-bottom: 3rem;
+}
+
+.partenaires-liste {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-lg);
+}
+
+.partenaires-liste a {
+    transition: transform 0.3s ease;
+}
+
+.partenaires-liste a:hover {
+    transform: translateY(-5px);
+}
+
+.partenaire-card {
+    flex: 1 1 12rem;
+    max-width: 16rem;
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
+.partenaire-card img {
+    width: 6rem;
+    height: 6rem;
+    object-fit: contain;
+    margin-bottom: var(--spacing-md);
+}
+
+.partenaire-card h3 {
+    color: var(--color-primary);
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-xs);
 }
