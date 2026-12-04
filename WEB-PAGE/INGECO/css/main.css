@@ -79,3 +79,27 @@ main {
     
     max-width: 40rem;
 }
+
+/* Navigation interne d'une page (ancres) */
+.sous-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-md);
+    padding-top: var(--spacing-md);
+}
+
+.sous-navigation a {
+    padding: var(--spacing-xs) var(--spacing-md);
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius);
+    color: var(--color-primary);
+    font-weight: var(--fw-md);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sous-navigation a:hover,
+.sous-navigation a:focus-visible {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}

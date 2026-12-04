@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>INGECO TERRITOIRES | Accueil</title>
 
-    <!-- Chemin du favicon à vérifier quand l'asset sera ajouté -->
-    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
@@ -26,12 +25,8 @@
             <nav class="navigation-principale" aria-label="Navigation principale">
                 <ul>
                     <li><a href="index.html" aria-current="page">Accueil</a></li>
-                    <li><a href="notreEquipe.html">Présentation</a></li>
-                    <li><a href="action.html">Actions</a></li>
+                    <li><a href="presentation.html">Présentation</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="offres.html">Offres</a></li>
-                    <li><a href="partenaires.html">Partenaires</a></li>
-                    <li><a href="proximite.html">Proximité</a></li>
                     <li class="formation"><a href="formation.html">Formations</a></li>
                 </ul>
             </nav>
@@ -81,16 +76,22 @@
             <h2>Nos services</h2>
             <ul class="liste-services">
                 <li class="service">
-                    <img src="./assets/icones/bag.svg" alt="">
-                    <h3>Emploi</h3>
+                    <a href="formation.html#offres">
+                        <img src="./assets/icones/bag.svg" alt="">
+                        <h3>Emploi</h3>
+                    </a>
                 </li>
                 <li class="service">
-                    <img src="./assets/icones/graduation-hat-alt-svgrepo-com.svg" alt="">
-                    <h3>Formations</h3>
+                    <a href="formation.html#formations">
+                        <img src="./assets/icones/graduation-hat-alt-svgrepo-com.svg" alt="">
+                        <h3>Formations</h3>
+                    </a>
                 </li>
                 <li class="service">
-                    <img src="./assets/icones/people.svg" alt="">
-                    <h3>Accompagnement</h3>
+                    <a href="presentation.html#actions">
+                        <img src="./assets/icones/people.svg" alt="">
+                        <h3>Accompagnement</h3>
+                    </a>
                 </li>
             </ul>
         </section>
@@ -113,10 +114,8 @@
     <footer>
         <div class="conteneur">
 
-            <!-- Partie supérieure du footer -->
             <div class="footer-haut flex row">
 
-                <!-- Logo et liens -->
                 <div class="footer-gauche flex row">
 
                     <!-- Logo -->
@@ -131,9 +130,8 @@
                         <h2>Navigation</h2>
 
                         <ul>
-                            <li><a href="notreEquipe.html">À propos</a></li>
-                            <li><a href="action.html">Nos actions</a></li>
-                            <li><a href="offres.html">Nos offres</a></li>
+                            <li><a href="presentation.html">À propos</a></li>
+                            <li><a href="formation.html">Formations et offres</a></li>
                             <li><a href="contact.html">Contact</a></li>
                         </ul>
                     </nav>
@@ -141,7 +139,7 @@
                     <!-- Informations -->
                     <div class="informations-footer">
                         <h2>Informations</h2>
-                        <!-- Liens à définir ultérieurement -->
+                        <!-- Liens à définir -->
                         <ul>
                             <li>Mentions légales</li>
                             <li>Confidentialité</li>

@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INGECO TERRITOIRES | Notre équipe</title>
+    <title>INGECO TERRITOIRES | Présentation</title>
 
-    <!-- Chemin du favicon à vérifier dans le projet -->
-    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
@@ -25,12 +24,8 @@
             <nav class="navigation-principale" aria-label="Navigation principale">
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
-                    <li><a href="notreEquipe.html" aria-current="page">Présentation</a></li>
-                    <li><a href="action.html">Actions</a></li>
+                    <li><a href="presentation.html" aria-current="page">Présentation</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="offres.html">Offres</a></li>
-                    <li><a href="partenaires.html">Partenaires</a></li>
-                    <li><a href="proximite.html">Proximité</a></li>
                     <li class="formation"><a href="formation.html">Formations</a></li>
                 </ul>
             </nav>
@@ -47,12 +42,49 @@
             <div class="background-titre1"></div>
 
             <div class="bandeau-contenu conteneur flex">
-                <h1>Présentations de <br> l'equipe</h1>
+                <h1>Présentation<br>de l'association</h1>
+            </div>
+        </section>
+
+        <nav class="conteneur sous-navigation" aria-label="Sections de la page">
+            <a href="#actions">Actions</a>
+            <a href="#equipe">Équipe</a>
+            <a href="#partenaires">Partenaires</a>
+        </nav>
+
+        <!-- Domaines d'action (ex-page Actions) -->
+        <section class="actions-section conteneur" id="actions">
+            <h2>Nos domaines d'action</h2>
+            <div class="domaines-liste">
+                <!-- Informations Guyane / France hexagonale à préciser -->
+                <article class="domaine domaine-principal">
+                    <img src="./assets/Place holder.png" alt="">
+                    <div class="contenu-domaine">
+                        <h3>Projet territorial</h3>
+                        <p>Un plan partagé pour développer un territoire.</p>
+                    </div>
+                </article>
+                <article class="domaine">
+                    <h3>Insertion professionnelle</h3>
+                    <p>Accompagner les personnes dans leur parcours vers l'emploi et favoriser leur autonomie professionnelle.</p>
+                </article>
+                <article class="domaine">
+                    <h3>Accompagnement social</h3>
+                    <p>Faciliter l'accès aux ressources et accompagner les personnes dans leurs démarches quotidiennes.</p>
+                </article>
+                <article class="domaine">
+                    <h3>Développement territorial</h3>
+                    <p>Soutenir les initiatives locales et contribuer au développement économique et social des territoires.</p>
+                </article>
+                <article class="domaine">
+                    <h3>Formation et compétences</h3>
+                    <p>Favoriser l'acquisition de nouvelles compétences et accompagner les projets professionnels.</p>
+                </article>
             </div>
         </section>
 
         <!-- Introduction -->
-        <section class="equipe-intro conteneur">
+        <section class="equipe-intro conteneur" id="equipe">
             <h2>Notre équipe</h2>
             <p>Découvrez les femmes et les hommes qui s'engagent au quotidien pour vous accompagner.</p>
         </section>
@@ -138,6 +170,33 @@
                 </article>
             </div>
         </section>
+
+        <!-- Partenaires (ex-page Partenaires) : logos et noms à remplacer -->
+        <section class="partenaires-section conteneur" id="partenaires">
+            <h2>Nos partenaires</h2>
+            <div class="partenaires-liste">
+                <article class="card partenaire-card">
+                    <img src="./assets/Place holder.png" alt="">
+                    <h3>Nom du partenaire</h3>
+                    <p>Courte description du partenariat.</p>
+                </article>
+                <article class="card partenaire-card">
+                    <img src="./assets/Place holder.png" alt="">
+                    <h3>Nom du partenaire</h3>
+                    <p>Courte description du partenariat.</p>
+                </article>
+                <article class="card partenaire-card">
+                    <img src="./assets/Place holder.png" alt="">
+                    <h3>Nom du partenaire</h3>
+                    <p>Courte description du partenariat.</p>
+                </article>
+                <article class="card partenaire-card">
+                    <img src="./assets/Place holder.png" alt="">
+                    <h3>Nom du partenaire</h3>
+                    <p>Courte description du partenariat.</p>
+                </article>
+            </div>
+        </section>
     </main>
 
     <!-- ============== FOOTER ============== -->
@@ -162,9 +221,8 @@
                         <h2>Navigation</h2>
 
                         <ul>
-                            <li><a href="notreEquipe.html">À propos</a></li>
-                            <li><a href="action.html">Nos actions</a></li>
-                            <li><a href="offres.html">Nos offres</a></li>
+                            <li><a href="presentation.html">À propos</a></li>
+                            <li><a href="formation.html">Formations et offres</a></li>
                             <li><a href="contact.html">Contact</a></li>
                         </ul>
                     </nav>

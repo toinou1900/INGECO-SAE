@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>INGECO TERRITOIRES | Formations</title>
 
-    <!-- Chemin du favicon à vérifier quand l'asset sera ajouté -->
-    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
@@ -24,12 +23,8 @@
             <nav class="navigation-principale" aria-label="Navigation principale">
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
-                    <li><a href="notreEquipe.html">Présentation</a></li>
-                    <li><a href="action.html">Actions</a></li>
+                    <li><a href="presentation.html">Présentation</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="offres.html">Offres</a></li>
-                    <li><a href="partenaires.html">Partenaires</a></li>
-                    <li><a href="proximite.html">Proximité</a></li>
                     <li class="formation"><a href="formation.html" aria-current="page">Formations</a></li>
                 </ul>
             </nav>
@@ -43,39 +38,67 @@
             <div class="background-titre1"></div>
 
             <div class="bandeau-contenu conteneur flex">
-                <h1>Nos formations</h1>
-            <h2>Des parcours pour développer vos compétences</h2>
+                <h1>Formations<br>et offres</h1>
+                <h2>Développez vos compétences et trouvez votre prochaine opportunité</h2>
             </div>
         </section>
 
+        <nav class="conteneur sous-navigation" aria-label="Sections de la page">
+            <a href="#formations">Formations</a>
+            <a href="#offres">Offres d'emploi et de stages</a>
+        </nav>
+
         <section class="conteneur" id="Intro">
-            <h2>Découvrir nos formations</h2>
+            <h2>Se former, trouver un emploi</h2>
             <p>
-                Découvrez nos formations et accédez aux informations et aux inscriptions via nos partenaires.
+                Découvrez nos formations (informations et inscriptions via nos partenaires) et consultez nos offres d'emploi et de stages.
             </p>
         </section>
 
         <!-- Cartes provisoires : les destinations seront fournies par la cliente -->
-        <section id="Formations" class="conteneur" aria-label="Liste des formations">
-            <div class="formation-card">
-                <h3>Bureautique</h3>
-                <p class="information">Maîtrisez les outils de base de la bureautique pour optimiser votre productivité.</p>
-                <p class="petite-info">À distance – Tout public</p>
-                <button type="button" disabled>S'inscrire</button>
+        <section class="formations-section conteneur" id="formations">
+            <h2>Nos formations</h2>
+            <div class="formation-cards">
+                <div class="card formation-card">
+                    <h3>Bureautique</h3>
+                    <p class="information">Maîtrisez les outils de base de la bureautique pour optimiser votre productivité.</p>
+                    <p class="petite-info">À distance – Tout public</p>
+                    <button type="button" disabled>S'inscrire</button>
+                </div>
+                <div class="card formation-card">
+                    <h3>Insertion professionnelle</h3>
+                    <p class="information">Descriptif de la formation 2</p>
+                    <p class="petite-info">Public : demandeurs d'emploi</p>
+                    <button type="button" disabled>S'inscrire</button>
+                </div>
+                <div class="card formation-card">
+                    <h3>Développement durable</h3>
+                    <p class="information">Descriptif de la formation 3</p>
+                    <p class="petite-info">En présentiel – Tout public</p>
+                    <button type="button" disabled>S'inscrire</button>
+                </div>
             </div>
+        </section>
 
-            <div class="formation-card">
-                <h3>Insertion professionnelle</h3>
-                <p class="information">Descriptif de la formation 2</p>
-                <p class="petite-info">Public : demandeurs d'emploi</p>
-                <button type="button" disabled>S'inscrire</button>
-            </div>
-
-            <div class="formation-card">
-                <h3>Développement durable</h3>
-                <p class="information">Descriptif de la formation 3</p>
-                <p class="petite-info">En présentiel – Tout public</p>
-                <button type="button" disabled>S'inscrire</button>
+        <!-- Offres (ex-page Offres) : TODO séparer offres internes et externes une fois validées -->
+        <section class="offres-section conteneur" id="offres">
+            <h2>Offres d'emploi et de stages</h2>
+            <div class="offre-cards">
+                <article class="card offre-card">
+                    <h3>Agent d'accueil (H/F)</h3>
+                    <p>Accueil, orientation et accompagnement du public.</p>
+                    <button class="bouton-offre" type="button" disabled>Voir l'offre</button>
+                </article>
+                <article class="card offre-card">
+                    <h3>Assistant administratif (H/F)</h3>
+                    <p>Appui à la gestion administrative et au suivi des dossiers.</p>
+                    <button class="bouton-offre" type="button" disabled>Voir l'offre</button>
+                </article>
+                <article class="card offre-card">
+                    <h3>Chargé de projet (H/F)</h3>
+                    <p>Participer au développement des actions territoriales.</p>
+                    <button class="bouton-offre" type="button" disabled>Voir l'offre</button>
+                </article>
             </div>
         </section>
     </main>
@@ -101,9 +124,8 @@
                         <h2>Navigation</h2>
 
                         <ul>
-                            <li><a href="notreEquipe.html">À propos</a></li>
-                            <li><a href="action.html">Nos actions</a></li>
-                            <li><a href="offres.html">Nos offres</a></li>
+                            <li><a href="presentation.html">À propos</a></li>
+                            <li><a href="formation.html">Formations et offres</a></li>
                             <li><a href="contact.html">Contact</a></li>
                         </ul>
                     </nav>
