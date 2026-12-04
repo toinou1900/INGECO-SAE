@@ -94,7 +94,6 @@
     flex-direction: column;
     
     background-color: var(--color-surface);
-    border: 2px solid gray;
 }
 
 .equipe-card > img {
@@ -104,7 +103,6 @@
     object-fit: cover;
 
     background-color: var(--color-neutral);
-    border-bottom: 2px solid gray;
 }
 
 .equipe-card-contenu {
