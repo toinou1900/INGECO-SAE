@@ -43,32 +43,44 @@
             </div>
         </section>
 
-        <div class="contact-layout conteneur flex row">
-            <!-- Coordonnées -->
-            <section class="contact-info">
+        <div class="contact-layout conteneur">
+            <section class="contact-info flex">
                 <h2>Nos coordonnées</h2>
-                <div class="contact-adresse">
-                    <h3>Adresse</h3>
-                    <p>À définir</p>
-                    <img src="./assets/icones/pin-svgrepo-com.svg" alt="">
+                <div class="contact-card flex row">
+                    <span>
+                        <h3>Adresse</h3>
+                        <p>À définir</p>
+                    </span>
+
+                    <span>
+                        <img src="./assets/icones/pin-svgrepo-com.svg" alt="">
+                    </span>
                 </div>
-                <div class="contact-telephone">
-                    <h3>Téléphone</h3>
-                    <p>À définir</p>
-                    <img src="./assets/icones/phone-svgrepo-com.svg" alt="">
+                <div class="contact-card flex row">
+                    <span>
+                        <h3>Téléphone</h3>
+                        <p>À définir</p>
+                    </span>
+
+                    <span>
+                        <img src="./assets/icones/phone-svgrepo-com.svg" alt="">
+                    </span>
                 </div>
-                <div class="contact-email">
-                    <h3>Email</h3>
-                    <p>contact@ingeco-territoires.fr</p>
-                    <img src="./assets/icones/mail-alt-svgrepo-com.svg" alt="">
+                <div class="contact-card flex row">
+                    <span>
+                        <h3>Email</h3>
+                        <p>contact@ingeco-territoires.fr</p>
+                    </span>
+
+                    <span>
+                        <img src="./assets/icones/mail-alt-svgrepo-com.svg" alt="">
+                    </span>
                 </div>
             </section>
 
-            <!-- Formulaire : HTML corrigé, traitement à implémenter plus tard -->
             <section class="contact-formulaire">
                 <h2>Envoyez-nous un message</h2>
-                <!-- TODO : connecter le formulaire à une solution d'envoi. -->
-                <form>
+                <form class="flex">
                     <label for="nom">Nom</label>
                     <input type="text" id="nom" name="nom" required>
 
@@ -83,9 +95,7 @@
 
                     <label for="message">Message</label>
                     <textarea id="message" name="message" required></textarea>
-
-                    <!-- Désactivé tant qu'aucun traitement n'est connecté. -->
-                    <button type="submit" disabled>Envoyer le message</button>
+                    <button class="bouton" type="submit" disabled>Envoyer le message</button>
                 </form>
             </section>
         </div>
