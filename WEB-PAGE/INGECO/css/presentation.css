@@ -33,6 +33,7 @@
     border: 1px solid var(--color-border);
     border-left: 5px solid var(--color-accent);
     border-radius: var(--radius);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 
 .domaine h3 {
@@ -94,6 +95,7 @@
     flex-direction: column;
     
     background-color: var(--color-surface);
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.2);
 }
 
 .equipe-card > img {
@@ -149,6 +151,7 @@
     max-width: 16rem;
     padding: var(--spacing-lg);
     text-align: center;
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.2);
 }
 
 .partenaire-card img {
