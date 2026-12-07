@@ -96,6 +96,7 @@ main {
     color: var(--color-primary);
     font-weight: var(--fw-md);
     transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.1);
 }
 
 .sous-navigation a:hover,
