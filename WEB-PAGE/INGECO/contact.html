@@ -80,24 +80,25 @@
 
             <section class="contact-formulaire">
                 <h2>Envoyez-nous un message</h2>
-                <form class="flex">
-                    <label for="family-name">Nom</label>
-                    <input type="text" id="nom" name="nom" required>
-
-                    <label for="given-name">Prénom</label>
-                    <input type="text" id="prenom" name="prenom" required>
-
+                <form class="flex" autocomplete="on">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" autocomplete="family-name" required>
+            
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" autocomplete="given-name" required>
+            
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
-
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+            
                     <label for="telephone">Téléphone</label>
-                    <input type="tel" id="telephone" name="telephone">
-
+                    <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+            
                     <label for="message">Message</label>
                     <textarea id="message" name="message" required></textarea>
+            
                     <button class="bouton" type="submit" disabled>Envoyer le message</button>
                 </form>
-            </section>
+            </section>            
         </div>
     </main>
 
