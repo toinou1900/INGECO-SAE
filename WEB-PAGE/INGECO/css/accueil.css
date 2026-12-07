@@ -32,7 +32,6 @@
 
 .bloc-valeurs {
     background-color: var(--color-background);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 
 .icone-presentation {
@@ -117,6 +116,9 @@
 
     background-color: var(--color-accent);
     border-radius: var(--radius);
+}
+.section-contact {
+    box-shadow: 0px 7px 20px 0px rgba(0, 0, 0, 0.2);
 }
 
 .section-contact > .flex {
