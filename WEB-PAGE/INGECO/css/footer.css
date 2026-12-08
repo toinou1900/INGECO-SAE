@@ -19,6 +19,7 @@ footer {
 
 .footer-gauche {
     align-items: flex-start;
+    flex-direction: row;
     gap: 3rem;
 }
 
@@ -96,4 +97,12 @@ footer {
 .footer-bas p {
     font-size: var(--font-size-small);
     text-align: center;
+}
+
+@media (width <= 800px) {
+    .footer-gauche {
+        width: 100%;
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
 }

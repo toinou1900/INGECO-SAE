@@ -44,3 +44,7 @@ header > .conteneur > a img {
 .navigation-principale li:not(.bouton):hover {
     background-color: var(--color-border);
 }
+
+@media (width <= 800px) {
+    
+}

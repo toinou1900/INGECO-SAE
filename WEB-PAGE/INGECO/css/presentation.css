@@ -82,13 +82,14 @@
     gap: var(--spacing-lg);
 
     width: 100%;
-    max-width: 76rem;
+    width: 76rem;
     margin: 0 auto;
 }
 
 /* Style particulier des cartes de l'équipe */
 .equipe-card {
     flex: 1 1 18rem;
+    /*width: var(--card-width);*/
     max-width: var(--card-max-width);
 
     display: flex;
@@ -148,7 +149,7 @@
 
 .partenaire-card {
     flex: 1 1 12rem;
-    max-width: 16rem;
+    width: 16rem;
     padding: var(--spacing-lg);
     text-align: center;
     box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.2);
@@ -165,4 +166,19 @@
     color: var(--color-primary);
     font-size: var(--font-size-base);
     margin-bottom: var(--spacing-xs);
+}
+
+@media (width <= 800px) {
+    .equipe-card {
+        flex: 1 1 18rem;
+        max-width: var(--card-max-width);
+    }
+
+    .equipe-gp-cards {
+        width: 100%;
+    }
+
+    .domaines-liste {
+        grid-template-columns: 1fr;
+    }
 }

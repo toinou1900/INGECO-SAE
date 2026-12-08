@@ -77,7 +77,7 @@ main {
     font-size: var(--font-size-h3);
     font-weight: var(--fw-md);
     
-    max-width: 40rem;
+    width: 40rem;
 }
 
 /* Navigation interne d'une page (ancres) */
@@ -103,4 +103,8 @@ main {
 .sous-navigation a:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-background);
+}
+
+@media (width <= 800px) {
+    
 }

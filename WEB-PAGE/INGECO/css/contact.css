@@ -86,3 +86,8 @@
     font-size: var(--font-size-h3);
 }
 
+@media (width <= 800px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}

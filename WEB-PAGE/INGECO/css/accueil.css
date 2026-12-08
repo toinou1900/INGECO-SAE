@@ -82,7 +82,7 @@
 
 .service {
     flex: 1;
-    max-width: var(--card-max-width);
+    width: var(--card-width);
     padding: var(--spacing-xl);
 
     border: 1px solid var(--color-border);
@@ -110,14 +110,13 @@
 /* Contact : appel à l'action */
 .section-contact {
     width: 100%;
-    max-width: 70rem;
+    /* width: 70rem; */
     padding: 3rem var(--spacing-xl);
     margin: 0 auto var(--spacing-xl);
 
     background-color: var(--color-accent);
     border-radius: var(--radius);
-}
-.section-contact {
+
     box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.2);
 }
 
@@ -150,4 +149,24 @@
 
 .bouton-contact:hover {
     background-color: var(--color-background);
+}
+
+
+@media (width <= 800px) {
+    .presentation-grid {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
+
+    .section-services .liste-services {
+        align-items: center;
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
+
+    .section-contact > .flex {
+        flex-direction: column;
+        gap: var(--spacing-lg);
+    }
 }

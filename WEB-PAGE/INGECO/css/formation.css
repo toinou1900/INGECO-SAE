@@ -30,7 +30,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
     gap: var(--spacing-lg);
-    max-width: 76rem;
+    width: 76rem;
     margin: 0 auto;
 }
 
@@ -55,3 +55,14 @@
     font-weight: var(--fw-md);
 }
 
+@media (width <= 800px) {
+    .formations-section,
+    .offres-section {
+        width: 100%;
+    }
+    .formation-cards,
+    .offre-cards {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+}
