@@ -46,5 +46,13 @@ header > .conteneur > a img {
 }
 
 @media (width <= 800px) {
-    
+    .navigation-principale {
+        width: 100%;
+    }
+
+    .navigation-principale ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-sm);
+    }
 }

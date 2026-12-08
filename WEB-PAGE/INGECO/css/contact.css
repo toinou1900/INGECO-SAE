@@ -20,25 +20,30 @@
 }
 
 .contact-card {
-    border: 1px solid var(--color-background);
     border-radius: var(--radius);
     background-color: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.12);
 
     padding: 0.75rem 1rem;
     justify-content: space-between;
+    gap: var(--spacing-md);
 }
 
 .contact-card p {
     font-size: var(--font-size-small);
+    overflow-wrap: anywhere;
 }
 
-.contact-card span ~ span{
+.contact-icone {
     background-color: var(--color-surface);
     width: 3rem;
+    height: 3rem;
+    flex-shrink: 0;
+    align-self: center;
     border-radius: 50%;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
 .contact-card img {
@@ -73,6 +78,8 @@
 .contact-formulaire textarea {
     width: 100%;
     padding: 0.8rem;
+    font-family: inherit;
+    font-size: var(--font-size-base);
 
     border: 1px solid var(--color-border);
     border-radius: var(--radius);
@@ -80,14 +87,21 @@
 
 .contact-formulaire textarea {
     min-height: 10rem;
+    resize: vertical;
 }
 
 .contact-formulaire button {
+    font-family: inherit;
     font-size: var(--font-size-h3);
+    border: none;
 }
 
 @media (width <= 800px) {
     .contact-layout {
         grid-template-columns: 1fr;
+    }
+
+    .contact-formulaire {
+        padding: var(--spacing-lg);
     }
 }

@@ -99,7 +99,7 @@ img {
 /* Gère uniquement la largeur, le centrage et les marges intérieures. */
 .conteneur {
     width: 100%;
-    /* width: var(--desktop-width); */
+    max-width: var(--desktop-width);
     margin: 0 auto;
     padding: 0 var(--spacing-xl);
 }
@@ -142,18 +142,13 @@ img {
 }
 
 @media (width <= 800px) {
-    :root{
+    :root {
+        /* Typographie : version Mobile */
+        --font-size-h1: 2.25rem;
+        --font-size-h2: 1.75rem;
 
-    /* Espacements */
-    --spacing-xs: 0.25rem;
-    --spacing-sm: 0.5rem;
-    --spacing-md: 1rem;
-    --spacing-lg: 1.5rem;
-    --spacing-xl: 2rem;
-
-    /* Dimensions communes : version Mobile */
-    --bandeau-height: 15rem;
-    --card-width: 15rem;
+        /* Dimensions communes : version Mobile */
+        --bandeau-height: 15rem;
     }
 
     .conteneur {
@@ -164,4 +159,3 @@ img {
         display: none;
     }
 }
-    

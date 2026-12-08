@@ -16,7 +16,7 @@
 
 /* --------------- */
 /* domaine Actions */
-.action-section{
+.actions-section {
     padding-top: 3rem;
     padding-bottom: 3rem;
 }
@@ -82,7 +82,7 @@
     gap: var(--spacing-lg);
 
     width: 100%;
-    width: 76rem;
+    max-width: 76rem;
     margin: 0 auto;
 }
 
@@ -148,7 +148,6 @@
 }
 
 .partenaire-card {
-    flex: 1 1 12rem;
     width: 16rem;
     padding: var(--spacing-lg);
     text-align: center;
@@ -169,15 +168,6 @@
 }
 
 @media (width <= 800px) {
-    .equipe-card {
-        flex: 1 1 18rem;
-        max-width: var(--card-max-width);
-    }
-
-    .equipe-gp-cards {
-        width: 100%;
-    }
-
     .domaines-liste {
         grid-template-columns: 1fr;
     }

@@ -12,6 +12,7 @@ footer {
 /* ============== PARTIE SUPERIEURE ============== */
 
 .footer-haut {
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-start;
     gap: var(--spacing-xl);
@@ -20,6 +21,7 @@ footer {
 .footer-gauche {
     align-items: flex-start;
     flex-direction: row;
+    flex-wrap: wrap;
     gap: 3rem;
 }
 
