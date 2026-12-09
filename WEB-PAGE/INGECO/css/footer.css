@@ -50,7 +50,8 @@ footer {
     gap: var(--spacing-sm);
 }
 
-.navigation-footer a:hover {
+.navigation-footer a:hover,
+.informations-footer a:hover {
     text-decoration: underline;
 }
 
