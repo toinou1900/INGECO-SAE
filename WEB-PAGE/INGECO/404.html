@@ -15,9 +15,10 @@
 </head>
 
 <body>
+    <!-- En-tête : logo et navigation principale -->
     <header>
         <div class="conteneur flex row ">
-            <a class="invisible-mobile" href="index.html">
+            <a class="logo-entete" href="index.html">
                 <img src="./assets/logo/Logo_Ingeco_Territoires_multicolore.png"
                      alt="Logo INGECO TERRITOIRES">
             </a>
@@ -27,13 +28,15 @@
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="presentation.html">Présentation</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li class="bouton"><a href="formation.html">Formations</a></li>
+                    <li class="bouton"><a href="offres.html">Offres</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <!-- Contenu principal -->
     <main>
+        <!-- Appel à contacter -->
         <section class="section-contact">
             <div class="flex row">
                 <div>
@@ -47,6 +50,7 @@
 
  
 
+    <!-- Pied de page : liens et réseaux sociaux -->
     <footer>
         <div class="conteneur">
 
@@ -65,7 +69,7 @@
 
                         <ul>
                             <li><a href="presentation.html">À propos</a></li>
-                            <li><a href="formation.html">Formations et offres</a></li>
+                            <li><a href="offres.html">Formations et offres</a></li>
                             <li><a href="contact.html">Contact</a></li>
                         </ul>
                     </nav>
@@ -73,30 +77,30 @@
                     <div class="informations-footer">
                         <h2>Informations</h2>
                         <ul>
-                            <li><a href="#">Mentions légales</a></li>
-                            <li><a href="#">Confidentialité</a></li>
-                            <li><a href="#">Assistance</a></li>
+                            <li><a href="informations.html#mentions">Mentions légales</a></li>
+                            <li><a href="informations.html#confidentialite">Confidentialité</a></li>
+                            <li><a href="informations.html#assistance">Assistance</a></li>
                         </ul>
                     </div>
                 </div>
 
-                <nav class="reseaux-sociaux invisible-mobile"
+                <nav class="reseaux-sociaux"
                     aria-label="Réseaux sociaux">
                     <ul>
                         <li>
-                            <a href="#" aria-label="Instagram">
+                            <a href="https://www.instagram.com/" aria-label="Instagram">
                                 <img src="./assets/icones/instagram.svg"
                                     alt="">
                             </a>
                         </li>
                         <li class="facebook">
-                            <a href="#" aria-label="Facebook">
+                            <a href="https://www.facebook.com/" aria-label="Facebook">
                                 <img src="./assets/icones/facebook.svg"
                                     alt="">
                             </a>
                         </li>
                         <li>
-                            <a href="#" aria-label="LinkedIn">
+                            <a href="https://www.linkedin.com/" aria-label="LinkedIn">
                                 <img src="./assets/icones/linkedin.svg"
                                     alt="">
                             </a>
@@ -111,6 +115,8 @@
 
         </div>
     </footer>
+    <!-- data.js doit être chargé avant script.js -->
+    <script src="js/data.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

@@ -110,3 +110,9 @@ main {
         width: 100%;
     }
 }
+/* Sous-titre du bandeau */
+.bandeau-main .sous-titre { color: var(--color-background); font-size: var(--font-size-h3); max-width: 40rem; }
+/* Titre de section centré */
+.titre-section { color: var(--color-primary); text-align: center; margin-bottom: var(--spacing-xl); }
+/* Pages de texte */
+.texte-legal { padding-top: var(--spacing-xl); padding-bottom: var(--spacing-md); }

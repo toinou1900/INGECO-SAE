@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INGECO TERRITOIRES | Formations</title>
+    <title>INGECO TERRITOIRES | Offres</title>
 
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,9 +13,10 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <!-- En-tête : logo et navigation principale -->
     <header>
         <div class="conteneur flex row ">
-            <a class="invisible-mobile" href="index.html">
+            <a class="logo-entete" href="index.html">
                 <img src="./assets/logo/Logo_Ingeco_Territoires_multicolore.png"
                      alt="Logo INGECO TERRITOIRES">
             </a>
@@ -25,13 +26,15 @@
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="presentation.html">Présentation</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li class="bouton"><a href="formation.html" aria-current="page">Formations</a></li>
+                    <li class="bouton"><a href="offres.html" aria-current="page">Offres</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <!-- Contenu principal -->
     <main>
+        <!-- Bandeau illustré et titre -->
         <section class="bandeau-main">
             <img src="./assets/img/Collaboration%20joyeuse%20au%20bureau.png" alt="" class="image-accueil">
             <div class="background-bandeau"></div>
@@ -39,15 +42,17 @@
 
             <div class="bandeau-contenu conteneur flex">
                 <h1>Formations<br>et offres</h1>
-                <h2>Développez vos compétences et trouvez votre prochaine opportunité</h2>
+                <p class="sous-titre">Développez vos compétences et trouvez votre prochaine opportunité</p>
             </div>
         </section>
 
+        <!-- Section de contenu -->
         <nav class="conteneur sous-navigation" aria-label="Sections de la page">
             <a href="#formations">Formations</a>
             <a href="#offres">Offres d'emploi et de stages</a>
         </nav>
 
+        <!-- Section de contenu -->
         <section class="conteneur" id="intro">
             <h2>Se former, trouver un emploi</h2>
             <p>
@@ -55,75 +60,27 @@
             </p>
         </section>
 
+        <!-- Formations -->
         <section class="formations-section conteneur" id="formations">
             <h2>Nos formations</h2>
-            <div class="formation-cards">
-                <div class="card formation-card">
-                    <div>
-                        <h3>Bureautique</h3>
-                        <p class="information">Maîtrisez les outils de base de la bureautique pour optimiser votre productivité.</p>
-                        <p class="petite-info">À distance – Tout public</p>
-                    </div>
-
-                    <a href="" class="bouton">S'inscrire</a>
-                </div>
-                <div class="card formation-card">
-                    <div>
-                        <h3>Insertion professionnelle</h3>
-                        <p class="information">Descriptif de la formation 2</p>
-                        <p class="petite-info">Public : demandeurs d'emploi</p>
-                    </div>
-
-                    <a href="" class="bouton">S'inscrire</a>
-                </div>
-                <div class="card formation-card">
-                    <div>
-                        <h3>Développement durable</h3>
-                        <p class="information">Descriptif de la formation 3</p>
-                        <p class="petite-info">En présentiel – Tout public</p>
-                    </div>
-
-                    <a href="" class="bouton">S'inscrire</a>
-                </div>
+            <!-- Cartes générées depuis js/data.js -->
+            <div class="formation-cards" id="liste-formations">
+                <noscript><p>Activez JavaScript pour afficher ce contenu.</p></noscript>
             </div>
         </section>
 
         
+        <!-- Offres d’emploi et de stage -->
         <section class="offres-section conteneur" id="offres">
             <h2>Offres d'emploi et de stages</h2>
-            <div class="offre-cards">
-
-                <article class="card offre-card">
-                    <div>
-                        <h3>Agent d'accueil (H/F)</h3>
-                        <p>Accueil, orientation et accompagnement du public.</p>
-                    </div>
-
-                    <a href="" class="bouton">Voir l'offre</a>
-                </article>
-
-                <article class="card offre-card">
-                    <div>
-                        <h3>Assistant administratif (H/F)</h3>
-                        <p>Appui à la gestion administrative et au suivi des dossiers.</p>
-                    </div>
-
-                    <a href="" class="bouton">Voir l'offre</a>
-                </article>
-
-                <article class="card offre-card">
-                    <div>
-                        <h3>Chargé de projet (H/F)</h3>
-                        <p>Participer au développement des actions territoriales.</p>
-                    </div>
-
-                    <a href="" class="bouton">Voir l'offre</a>
-                </article>
-
+            <!-- Cartes générées depuis js/data.js -->
+            <div class="offre-cards" id="liste-offres">
+                <noscript><p>Activez JavaScript pour afficher ce contenu.</p></noscript>
             </div>
         </section>
     </main>
 
+    <!-- Pied de page : liens et réseaux sociaux -->
     <footer>
         <div class="conteneur">
 
@@ -142,7 +99,7 @@
 
                         <ul>
                             <li><a href="presentation.html">À propos</a></li>
-                            <li><a href="formation.html">Formations et offres</a></li>
+                            <li><a href="offres.html">Formations et offres</a></li>
                             <li><a href="contact.html">Contact</a></li>
                         </ul>
                     </nav>
@@ -150,30 +107,30 @@
                     <div class="informations-footer">
                         <h2>Informations</h2>
                         <ul>
-                            <li><a href="#">Mentions légales</a></li>
-                            <li><a href="#">Confidentialité</a></li>
-                            <li><a href="#">Assistance</a></li>
+                            <li><a href="informations.html#mentions">Mentions légales</a></li>
+                            <li><a href="informations.html#confidentialite">Confidentialité</a></li>
+                            <li><a href="informations.html#assistance">Assistance</a></li>
                         </ul>
                     </div>
                 </div>
 
-                <nav class="reseaux-sociaux invisible-mobile"
+                <nav class="reseaux-sociaux"
                     aria-label="Réseaux sociaux">
                     <ul>
                         <li>
-                            <a href="#" aria-label="Instagram">
+                            <a href="https://www.instagram.com/" aria-label="Instagram">
                                 <img src="./assets/icones/instagram.svg"
                                     alt="">
                             </a>
                         </li>
                         <li class="facebook">
-                            <a href="#" aria-label="Facebook">
+                            <a href="https://www.facebook.com/" aria-label="Facebook">
                                 <img src="./assets/icones/facebook.svg"
                                     alt="">
                             </a>
                         </li>
                         <li>
-                            <a href="#" aria-label="LinkedIn">
+                            <a href="https://www.linkedin.com/" aria-label="LinkedIn">
                                 <img src="./assets/icones/linkedin.svg"
                                     alt="">
                             </a>
@@ -188,6 +145,8 @@
 
         </div>
     </footer>
+    <!-- data.js doit être chargé avant script.js -->
+    <script src="js/data.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

@@ -56,3 +56,7 @@ header > .conteneur > a img {
         gap: var(--spacing-sm);
     }
 }
+/* Mobile : logo centré au-dessus du menu */
+@media (width <= 800px) {
+    header > .conteneur { flex-direction: column; gap: var(--spacing-md); }
+}

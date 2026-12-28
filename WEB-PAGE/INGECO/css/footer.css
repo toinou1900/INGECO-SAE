@@ -109,3 +109,7 @@ footer {
         gap: var(--spacing-lg);
     }
 }
+/* Mobile : réseaux sociaux centrés */
+@media (width <= 800px) {
+    .reseaux-sociaux { margin: 0 auto; }
+}
