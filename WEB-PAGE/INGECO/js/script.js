@@ -9,7 +9,7 @@ function toggles(idPremier, ...idsSecondaires) {
 	if (!premier) return;
 
 	const premierEstVisible = !premier.hidden;
-	premier.hidden = !premierEstVisible;
+	premier.hidden = premierEstVisible;
 
 	idsSecondaires.forEach((id) => {
 		if (!id) return;
